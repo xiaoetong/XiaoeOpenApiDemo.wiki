@@ -47,7 +47,7 @@
 * [获取用户资产账户](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
 * [用户是否拥有某项资产](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
 
-## 收资产权益
+## 活动管理
 
-* [获取用户资产账户](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
+* [提交报名](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E6%8F%90%E4%BA%A4%E6%8A%A5%E5%90%8D)
 * [用户是否拥有某项资产](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
