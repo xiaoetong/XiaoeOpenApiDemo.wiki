@@ -22,3 +22,6 @@
 ## Information
 
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+
+* [[关于|About_US]]
+* [[测试|Shome-by-JFinal]]
