@@ -10,7 +10,7 @@
 **请求方式及url：** 
 - `get`
 
-- 请求接口` http://api.xiaoe-tech.com/token `
+- 请求接口` https://api.xiaoe-tech.com/token `
 
 **参数：** 
 
