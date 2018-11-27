@@ -46,3 +46,8 @@
 
 * [获取用户资产账户](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
 * [用户是否拥有某项资产](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
+
+## 收资产权益
+
+* [获取用户资产账户](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
+* [用户是否拥有某项资产](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
