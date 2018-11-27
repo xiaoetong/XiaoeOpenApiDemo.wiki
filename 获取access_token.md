@@ -60,6 +60,6 @@
 
  **备注**
 
-- 错误码请查看全局返回码说明
+- 错误码请查看 [全局返回码](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%85%A8%E5%B1%80%E8%BF%94%E5%9B%9E%E7%A0%81%E8%AF%B4%E6%98%8E)
 
 
