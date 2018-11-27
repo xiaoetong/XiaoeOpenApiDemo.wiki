@@ -50,4 +50,5 @@
 ## 活动管理
 
 * [提交报名](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E6%8F%90%E4%BA%A4%E6%8A%A5%E5%90%8D)
+* [查询活动状态](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E6%9F%A5%E8%AF%A2%E6%B4%BB%E5%8A%A8%E7%8A%B6%E6%80%81)
 * [用户是否拥有某项资产](https://github.com/xiaoetong/XiaoeOpenApiDemo/wiki/%E5%BE%85%E8%A1%A5%E5%85%85)
